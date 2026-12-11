@@ -1,0 +1,2304 @@
+{
+  "baseUrl": "http://127.0.0.1:43981",
+  "calls": [
+    {
+      "httpStatus": 200,
+      "method": "POST",
+      "name": "reset",
+      "path": "/api/reset",
+      "response": {
+        "accepted": true,
+        "action": "reset",
+        "ok": true,
+        "state": {
+          "E": 0,
+          "cMax": 1,
+          "cMean": 1,
+          "cMin": 1,
+          "cMinI": 0,
+          "cMinJ": 0,
+          "cumulativeE": 0,
+          "grid": 64,
+          "gridN": 64,
+          "history": [
+            {
+              "U": 0,
+              "accepted": true,
+              "action": "reset",
+              "cMin": 1,
+              "cumulativeE": 0,
+              "deltaE": 0,
+              "id": 1,
+              "m": 0,
+              "message": "已复位：c=s=1、E=0。",
+              "qStar": 0,
+              "s": 1,
+              "status": "reset",
+              "tau": 0,
+              "time": 1796957696
+            }
+          ],
+          "restartPersisted": true,
+          "s": 1
+        }
+      },
+      "wallMs": 0.8289220277220011
+    },
+    {
+      "httpStatus": 200,
+      "method": "POST",
+      "name": "solve_0.16_0.8_1.5",
+      "path": "/api/solve",
+      "response": {
+        "accepted": true,
+        "coarseScan": [
+          {
+            "cMin": 0.1288609428,
+            "deltaE": 0.6465678917,
+            "elapsedMs": 17.45,
+            "feasible": false,
+            "positive": true,
+            "q": 0,
+            "s": 1,
+            "steps": 1297
+          },
+          {
+            "cMin": 0.1345466051,
+            "deltaE": 0.6641612286,
+            "elapsedMs": 17.1,
+            "feasible": false,
+            "positive": true,
+            "q": 0.1,
+            "s": 0.9674256122,
+            "steps": 1307
+          },
+          {
+            "cMin": 0.1409825607,
+            "deltaE": 0.6795108906,
+            "elapsedMs": 6.05,
+            "feasible": false,
+            "positive": true,
+            "q": 0.2,
+            "s": 0.937531356,
+            "steps": 1317
+          },
+          {
+            "cMin": 0.1479435084,
+            "deltaE": 0.6924897105,
+            "elapsedMs": 5.42,
+            "feasible": false,
+            "positive": true,
+            "q": 0.3,
+            "s": 0.9105929927,
+            "steps": 1327
+          },
+          {
+            "cMin": 0.1551431035,
+            "deltaE": 0.7029934491,
+            "elapsedMs": 5.45,
+            "feasible": false,
+            "positive": true,
+            "q": 0.4,
+            "s": 0.8867594116,
+            "steps": 1337
+          },
+          {
+            "cMin": 0.1622931465,
+            "deltaE": 0.7109646883,
+            "elapsedMs": 5.57,
+            "feasible": true,
+            "positive": true,
+            "q": 0.5,
+            "s": 0.8660087924,
+            "steps": 1347
+          },
+          {
+            "cMin": 0.1691530781,
+            "deltaE": 0.7164030681,
+            "elapsedMs": 5.55,
+            "feasible": true,
+            "positive": true,
+            "q": 0.6,
+            "s": 0.8481577832,
+            "steps": 1357
+          },
+          {
+            "cMin": 0.1755572349,
+            "deltaE": 0.7193614603,
+            "elapsedMs": 5.58,
+            "feasible": true,
+            "positive": true,
+            "q": 0.7,
+            "s": 0.8329087014,
+            "steps": 1368
+          },
+          {
+            "cMin": 0.1814179941,
+            "deltaE": 0.7199329069,
+            "elapsedMs": 5.63,
+            "feasible": true,
+            "positive": true,
+            "q": 0.8,
+            "s": 0.8199094732,
+            "steps": 1378
+          },
+          {
+            "cMin": 0.1867131037,
+            "deltaE": 0.7182335897,
+            "elapsedMs": 5.64,
+            "feasible": true,
+            "positive": true,
+            "q": 0.9,
+            "s": 0.8088053268,
+            "steps": 1388
+          },
+          {
+            "cMin": 0.1914649724,
+            "deltaE": 0.7143878604,
+            "elapsedMs": 5.86,
+            "feasible": true,
+            "positive": true,
+            "q": 1,
+            "s": 0.7992721931,
+            "steps": 1398
+          },
+          {
+            "cMin": 0.1957210128,
+            "deltaE": 0.7085170261,
+            "elapsedMs": 5.81,
+            "feasible": true,
+            "positive": true,
+            "q": 1.1,
+            "s": 0.7910319897,
+            "steps": 1408
+          },
+          {
+            "cMin": 0.1995385368,
+            "deltaE": 0.7007326474,
+            "elapsedMs": 5.78,
+            "feasible": true,
+            "positive": true,
+            "q": 1.2,
+            "s": 0.7838550227,
+            "steps": 1418
+          },
+          {
+            "cMin": 0.202975165,
+            "deltaE": 0.6911334777,
+            "elapsedMs": 5.82,
+            "feasible": true,
+            "positive": true,
+            "q": 1.3,
+            "s": 0.7775554675,
+            "steps": 1428
+          },
+          {
+            "cMin": 0.2060838018,
+            "deltaE": 0.6798048507,
+            "elapsedMs": 5.93,
+            "feasible": true,
+            "positive": true,
+            "q": 1.4,
+            "s": 0.7719843149,
+            "steps": 1438
+          },
+          {
+            "cMin": 0.2089106742,
+            "deltaE": 0.6668194535,
+            "elapsedMs": 5.91,
+            "feasible": true,
+            "positive": true,
+            "q": 1.5,
+            "s": 0.7670222298,
+            "steps": 1448
+          },
+          {
+            "cMin": 0.2114951035,
+            "deltaE": 0.6522387293,
+            "elapsedMs": 5.96,
+            "feasible": true,
+            "positive": true,
+            "q": 1.6,
+            "s": 0.762573342,
+            "steps": 1458
+          },
+          {
+            "cMin": 0.2138701441,
+            "deltaE": 0.6361144028,
+            "elapsedMs": 5.99,
+            "feasible": true,
+            "positive": true,
+            "q": 1.7,
+            "s": 0.7585602256,
+            "steps": 1469
+          },
+          {
+            "cMin": 0.2160632474,
+            "deltaE": 0.6184902092,
+            "elapsedMs": 6.02,
+            "feasible": true,
+            "positive": true,
+            "q": 1.8,
+            "s": 0.7549198685,
+            "steps": 1479
+          },
+          {
+            "cMin": 0.2180974679,
+            "deltaE": 0.5994029269,
+            "elapsedMs": 6.1,
+            "feasible": true,
+            "positive": true,
+            "q": 1.9,
+            "s": 0.7516007061,
+            "steps": 1489
+          },
+          {
+            "cMin": 0.2199920548,
+            "deltaE": 0.5788837469,
+            "elapsedMs": 6.16,
+            "feasible": true,
+            "positive": true,
+            "q": 2,
+            "s": 0.7485601779,
+            "steps": 1499
+          },
+          {
+            "cMin": 0.2217631867,
+            "deltaE": 0.5569591867,
+            "elapsedMs": 6.15,
+            "feasible": true,
+            "positive": true,
+            "q": 2.1,
+            "s": 0.7457629104,
+            "steps": 1509
+          },
+          {
+            "cMin": 0.2234245324,
+            "deltaE": 0.5336518895,
+            "elapsedMs": 6.26,
+            "feasible": true,
+            "positive": true,
+            "q": 2.2,
+            "s": 0.7431792932,
+            "steps": 1519
+          },
+          {
+            "cMin": 0.2249877071,
+            "deltaE": 0.5089812794,
+            "elapsedMs": 6.24,
+            "feasible": true,
+            "positive": true,
+            "q": 2.3,
+            "s": 0.7407843702,
+            "steps": 1529
+          },
+          {
+            "cMin": 0.2264626399,
+            "deltaE": 0.4829640972,
+            "elapsedMs": 6.29,
+            "feasible": true,
+            "positive": true,
+            "q": 2.4,
+            "s": 0.7385569696,
+            "steps": 1539
+          },
+          {
+            "cMin": 0.2278578696,
+            "deltaE": 0.4556148389,
+            "elapsedMs": 6.3,
+            "feasible": true,
+            "positive": true,
+            "q": 2.5,
+            "s": 0.7364790181,
+            "steps": 1549
+          },
+          {
+            "cMin": 0.229180823,
+            "deltaE": 0.4269460643,
+            "elapsedMs": 6.35,
+            "feasible": true,
+            "positive": true,
+            "q": 2.6,
+            "s": 0.7345350148,
+            "steps": 1560
+          },
+          {
+            "cMin": 0.2304378459,
+            "deltaE": 0.3969688926,
+            "elapsedMs": 6.43,
+            "feasible": true,
+            "positive": true,
+            "q": 2.7,
+            "s": 0.7327115217,
+            "steps": 1570
+          },
+          {
+            "cMin": 0.2316346019,
+            "deltaE": 0.3656929426,
+            "elapsedMs": 6.52,
+            "feasible": true,
+            "positive": true,
+            "q": 2.8,
+            "s": 0.7309969246,
+            "steps": 1580
+          },
+          {
+            "cMin": 0.2327760361,
+            "deltaE": 0.3331267351,
+            "elapsedMs": 6.5,
+            "feasible": true,
+            "positive": true,
+            "q": 2.9,
+            "s": 0.7293810755,
+            "steps": 1590
+          },
+          {
+            "cMin": 0.2338665189,
+            "deltaE": 0.2992778088,
+            "elapsedMs": 6.6,
+            "feasible": true,
+            "positive": true,
+            "q": 3,
+            "s": 0.7278550805,
+            "steps": 1600
+          },
+          {
+            "cMin": 0.2349099315,
+            "deltaE": 0.2641528582,
+            "elapsedMs": 6.61,
+            "feasible": true,
+            "positive": true,
+            "q": 3.1,
+            "s": 0.7264111098,
+            "steps": 1610
+          },
+          {
+            "cMin": 0.2359097356,
+            "deltaE": 0.2277578504,
+            "elapsedMs": 6.61,
+            "feasible": true,
+            "positive": true,
+            "q": 3.2,
+            "s": 0.7250422424,
+            "steps": 1620
+          },
+          {
+            "cMin": 0.2368690318,
+            "deltaE": 0.1900981219,
+            "elapsedMs": 6.63,
+            "feasible": true,
+            "positive": true,
+            "q": 3.3,
+            "s": 0.7237423359,
+            "steps": 1630
+          },
+          {
+            "cMin": 0.2377906077,
+            "deltaE": 0.1511784609,
+            "elapsedMs": 6.72,
+            "feasible": true,
+            "positive": true,
+            "q": 3.4,
+            "s": 0.7225059194,
+            "steps": 1640
+          },
+          {
+            "cMin": 0.2386769791,
+            "deltaE": 0.1110031773,
+            "elapsedMs": 6.77,
+            "feasible": true,
+            "positive": true,
+            "q": 3.5,
+            "s": 0.7213281025,
+            "steps": 1650
+          },
+          {
+            "cMin": 0.2395304565,
+            "deltaE": 0.0695761155,
+            "elapsedMs": 7.8,
+            "feasible": true,
+            "positive": true,
+            "q": 3.6,
+            "s": 0.7202045174,
+            "steps": 1661
+          },
+          {
+            "cMin": 0.2403530433,
+            "deltaE": 0.0269008901,
+            "elapsedMs": 6.87,
+            "feasible": true,
+            "positive": true,
+            "q": 3.7,
+            "s": 0.7191311833,
+            "steps": 1671
+          },
+          {
+            "cMin": 0.241146658,
+            "deltaE": -0.0170193486,
+            "elapsedMs": 6.87,
+            "feasible": true,
+            "positive": false,
+            "q": 3.8,
+            "s": 0.7181045583,
+            "steps": 1681
+          },
+          {
+            "cMin": 0.2419130231,
+            "deltaE": -0.0621816917,
+            "elapsedMs": 6.89,
+            "feasible": true,
+            "positive": false,
+            "q": 3.9,
+            "s": 0.7171214215,
+            "steps": 1691
+          },
+          {
+            "cMin": 0.2426537164,
+            "deltaE": -0.1085834855,
+            "elapsedMs": 6.96,
+            "feasible": true,
+            "positive": false,
+            "q": 4,
+            "s": 0.716178851,
+            "steps": 1701
+          }
+        ],
+        "committedState": {
+          "E": 0.720332191193,
+          "cMax": 0.778063557244,
+          "cMean": 0.410226309097,
+          "cMin": 0.180209258144,
+          "cMinI": 63,
+          "cMinJ": 63,
+          "cumulativeE": 0.720332191193,
+          "grid": 64,
+          "gridN": 64,
+          "history": [
+            {
+              "U": 0,
+              "accepted": true,
+              "action": "reset",
+              "cMin": 1,
+              "cumulativeE": 0,
+              "deltaE": 0,
+              "id": 1,
+              "m": 0,
+              "message": "已复位：c=s=1、E=0。",
+              "qStar": 0,
+              "s": 1,
+              "status": "reset",
+              "tau": 0,
+              "time": 1796957696
+            },
+            {
+              "U": 0.8,
+              "accepted": true,
+              "action": "solve",
+              "cMin": 0.18020926,
+              "cumulativeE": 0.7203321912,
+              "deltaE": 0.72033219,
+              "id": 2,
+              "m": 0.16,
+              "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+              "qStar": 0.779737,
+              "s": 0.82187962,
+              "status": "accepted",
+              "tau": 1.5,
+              "time": 1796957697
+            }
+          ],
+          "restartPersisted": true,
+          "s": 0.821879615432
+        },
+        "cumulativeE": 0.720332191193,
+        "elapsedMs": 867.48,
+        "fineEvaluations": 5,
+        "fineTrace": [
+          {
+            "cMin": 0.1792006305,
+            "deltaE": 0.7203084643,
+            "elapsedMs": 87.47,
+            "feasible": true,
+            "positive": true,
+            "q": 0.762229,
+            "s": 0.8240878011,
+            "steps": 5331
+          },
+          {
+            "cMin": 0.1808238998,
+            "deltaE": 0.7203114946,
+            "elapsedMs": 102.02,
+            "feasible": true,
+            "positive": true,
+            "q": 0.790557,
+            "s": 0.820545346,
+            "steps": 5337
+          },
+          {
+            "cMin": 0.1818042803,
+            "deltaE": 0.7202212461,
+            "elapsedMs": 87.23,
+            "feasible": true,
+            "positive": true,
+            "q": 0.808065,
+            "s": 0.8184344123,
+            "steps": 5341
+          },
+          {
+            "cMin": 0.1802092581,
+            "deltaE": 0.7203321912,
+            "elapsedMs": 86.98,
+            "feasible": true,
+            "positive": true,
+            "q": 0.779737,
+            "s": 0.8218796154,
+            "steps": 5335
+          },
+          {
+            "cMin": 0.1798260508,
+            "deltaE": 0.7203315033,
+            "elapsedMs": 87.51,
+            "feasible": true,
+            "positive": true,
+            "q": 0.77305,
+            "s": 0.8227158005,
+            "steps": 5333
+          }
+        ],
+        "grid32": {
+          "cMin": 0.180276185027,
+          "cMinFinal": 0.180276185027,
+          "cMinI": 31,
+          "cMinJ": 31,
+          "cMinTime": 1.5,
+          "conservationError": 2.66e-15,
+          "deltaE": 0.720004527887,
+          "elapsedMs": 5.707,
+          "n": 32,
+          "q": 0.7797368877,
+          "reactionIntegral": 0.945604880905,
+          "s": 0.822379228242,
+          "steps": 1376,
+          "totalE": 0.720004527887
+        },
+        "grid64": {
+          "cMin": 0.180209258144,
+          "cMinFinal": 0.180209258144,
+          "cMinI": 63,
+          "cMinJ": 63,
+          "cMinTime": 1.5,
+          "conservationError": 2.22e-15,
+          "deltaE": 0.720332191193,
+          "elapsedMs": 88.275,
+          "n": 64,
+          "q": 0.7797368877,
+          "reactionIntegral": 0.946014460038,
+          "s": 0.821879615432,
+          "steps": 5335,
+          "totalE": 0.720332191193
+        },
+        "grids": {
+          "32": {
+            "cMin": 0.180276185027,
+            "cMinFinal": 0.180276185027,
+            "cMinI": 31,
+            "cMinJ": 31,
+            "cMinTime": 1.5,
+            "conservationError": 2.66e-15,
+            "deltaE": 0.720004527887,
+            "elapsedMs": 5.707,
+            "n": 32,
+            "q": 0.7797368877,
+            "reactionIntegral": 0.945604880905,
+            "s": 0.822379228242,
+            "steps": 1376,
+            "totalE": 0.720004527887
+          },
+          "64": {
+            "cMin": 0.180209258144,
+            "cMinFinal": 0.180209258144,
+            "cMinI": 63,
+            "cMinJ": 63,
+            "cMinTime": 1.5,
+            "conservationError": 2.22e-15,
+            "deltaE": 0.720332191193,
+            "elapsedMs": 88.275,
+            "n": 64,
+            "q": 0.7797368877,
+            "reactionIntegral": 0.946014460038,
+            "s": 0.821879615432,
+            "steps": 5335,
+            "totalE": 0.720332191193
+          }
+        },
+        "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+        "ok": true,
+        "qConstraint": null,
+        "qEconomic": 0.77973689,
+        "qStar": 0.77973689,
+        "q_star": 0.77973689,
+        "request": {
+          "U": 0.8,
+          "m": 0.16,
+          "qMax": 4,
+          "qMin": 0,
+          "tau": 1.5
+        },
+        "state": {
+          "E": 0.720332191193,
+          "grid": 64,
+          "note": "accepted state is committed only after success",
+          "s": 0.821879615432
+        },
+        "status": "accepted",
+        "table": [
+          {
+            "cMin": 0.180276185027,
+            "deltaE": 0.720004527887,
+            "n": 32,
+            "s": 0.822379228242
+          },
+          {
+            "cMin": 0.180209258144,
+            "deltaE": 0.720332191193,
+            "n": 64,
+            "s": 0.821879615432
+          }
+        ],
+        "valid": true
+      },
+      "wallMs": 868.8601399771869
+    },
+    {
+      "httpStatus": 200,
+      "method": "GET",
+      "name": "state_after_first",
+      "path": "/api/state",
+      "response": {
+        "E": 0.720332191193,
+        "cMax": 0.778063557244,
+        "cMean": 0.410226309097,
+        "cMin": 0.180209258144,
+        "cMinI": 63,
+        "cMinJ": 63,
+        "cumulativeE": 0.720332191193,
+        "grid": 64,
+        "gridN": 64,
+        "history": [
+          {
+            "U": 0,
+            "accepted": true,
+            "action": "reset",
+            "cMin": 1,
+            "cumulativeE": 0,
+            "deltaE": 0,
+            "id": 1,
+            "m": 0,
+            "message": "已复位：c=s=1、E=0。",
+            "qStar": 0,
+            "s": 1,
+            "status": "reset",
+            "tau": 0,
+            "time": 1796957696
+          },
+          {
+            "U": 0.8,
+            "accepted": true,
+            "action": "solve",
+            "cMin": 0.18020926,
+            "cumulativeE": 0.7203321912,
+            "deltaE": 0.72033219,
+            "id": 2,
+            "m": 0.16,
+            "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+            "qStar": 0.779737,
+            "s": 0.82187962,
+            "status": "accepted",
+            "tau": 1.5,
+            "time": 1796957697
+          }
+        ],
+        "restartPersisted": true,
+        "s": 0.821879615432
+      },
+      "wallMs": 0.71364501491189
+    },
+    {
+      "httpStatus": 200,
+      "method": "POST",
+      "name": "continue_0.6_1_reject",
+      "path": "/api/solve",
+      "response": {
+        "accepted": false,
+        "coarseScan": [
+          {
+            "cMin": 0.0583091202,
+            "deltaE": 0.1821613883,
+            "elapsedMs": 3.57,
+            "feasible": false,
+            "positive": true,
+            "q": 0,
+            "s": 0.8218796154,
+            "steps": 865
+          },
+          {
+            "cMin": 0.0619020936,
+            "deltaE": 0.1938772232,
+            "elapsedMs": 3.61,
+            "feasible": false,
+            "positive": true,
+            "q": 0.1,
+            "s": 0.7950001116,
+            "steps": 872
+          },
+          {
+            "cMin": 0.0658967962,
+            "deltaE": 0.2041089881,
+            "elapsedMs": 3.57,
+            "feasible": false,
+            "positive": true,
+            "q": 0.2,
+            "s": 0.7701731749,
+            "steps": 879
+          },
+          {
+            "cMin": 0.0702142793,
+            "deltaE": 0.2128121719,
+            "elapsedMs": 3.59,
+            "feasible": false,
+            "positive": true,
+            "q": 0.3,
+            "s": 0.7475332901,
+            "steps": 886
+          },
+          {
+            "cMin": 0.0747417028,
+            "deltaE": 0.2199493193,
+            "elapsedMs": 3.68,
+            "feasible": false,
+            "positive": true,
+            "q": 0.4,
+            "s": 0.7271667288,
+            "steps": 892
+          },
+          {
+            "cMin": 0.0793489352,
+            "deltaE": 0.2254975083,
+            "elapsedMs": 3.65,
+            "feasible": false,
+            "positive": true,
+            "q": 0.5,
+            "s": 0.7090833696,
+            "steps": 899
+          },
+          {
+            "cMin": 0.0839070002,
+            "deltaE": 0.2294537479,
+            "elapsedMs": 3.8,
+            "feasible": false,
+            "positive": true,
+            "q": 0.6,
+            "s": 0.6932066883,
+            "steps": 906
+          },
+          {
+            "cMin": 0.0883045724,
+            "deltaE": 0.2318363666,
+            "elapsedMs": 3.72,
+            "feasible": false,
+            "positive": true,
+            "q": 0.7,
+            "s": 0.6793829985,
+            "steps": 912
+          },
+          {
+            "cMin": 0.0924585702,
+            "deltaE": 0.2326828863,
+            "elapsedMs": 3.78,
+            "feasible": false,
+            "positive": true,
+            "q": 0.8,
+            "s": 0.6674045484,
+            "steps": 919
+          },
+          {
+            "cMin": 0.0963175536,
+            "deltaE": 0.2320456317,
+            "elapsedMs": 3.76,
+            "feasible": false,
+            "positive": true,
+            "q": 0.9,
+            "s": 0.6570376079,
+            "steps": 926
+          },
+          {
+            "cMin": 0.0998595663,
+            "deltaE": 0.2299858955,
+            "elapsedMs": 3.77,
+            "feasible": false,
+            "positive": true,
+            "q": 1,
+            "s": 0.6480479204,
+            "steps": 933
+          },
+          {
+            "cMin": 0.1030860288,
+            "deltaE": 0.2265685052,
+            "elapsedMs": 3.8,
+            "feasible": false,
+            "positive": true,
+            "q": 1.1,
+            "s": 0.6402187189,
+            "steps": 939
+          },
+          {
+            "cMin": 0.1060143472,
+            "deltaE": 0.2218572467,
+            "elapsedMs": 3.86,
+            "feasible": false,
+            "positive": true,
+            "q": 1.2,
+            "s": 0.633360465,
+            "steps": 946
+          },
+          {
+            "cMin": 0.1086708489,
+            "deltaE": 0.2159120373,
+            "elapsedMs": 3.91,
+            "feasible": false,
+            "positive": true,
+            "q": 1.3,
+            "s": 0.6273134617,
+            "steps": 953
+          },
+          {
+            "cMin": 0.1110853464,
+            "deltaE": 0.2087870943,
+            "elapsedMs": 3.89,
+            "feasible": false,
+            "positive": true,
+            "q": 1.4,
+            "s": 0.6219462309,
+            "steps": 960
+          },
+          {
+            "cMin": 0.1132874161,
+            "deltaE": 0.2005303663,
+            "elapsedMs": 3.95,
+            "feasible": false,
+            "positive": true,
+            "q": 1.5,
+            "s": 0.6171516405,
+            "steps": 966
+          },
+          {
+            "cMin": 0.1153043124,
+            "deltaE": 0.1911834527,
+            "elapsedMs": 3.98,
+            "feasible": false,
+            "positive": true,
+            "q": 1.6,
+            "s": 0.6128426636,
+            "steps": 973
+          },
+          {
+            "cMin": 0.1171600336,
+            "deltaE": 0.1807822941,
+            "elapsedMs": 3.99,
+            "feasible": false,
+            "positive": true,
+            "q": 1.7,
+            "s": 0.6089482628,
+            "steps": 980
+          },
+          {
+            "cMin": 0.118875185,
+            "deltaE": 0.1693576737,
+            "elapsedMs": 4.01,
+            "feasible": false,
+            "positive": true,
+            "q": 1.8,
+            "s": 0.6054101885,
+            "steps": 987
+          },
+          {
+            "cMin": 0.1204672221,
+            "deltaE": 0.1569359803,
+            "elapsedMs": 4.12,
+            "feasible": false,
+            "positive": true,
+            "q": 1.9,
+            "s": 0.6021803226,
+            "steps": 993
+          },
+          {
+            "cMin": 0.1219508647,
+            "deltaE": 0.1435397082,
+            "elapsedMs": 4.1,
+            "feasible": false,
+            "positive": true,
+            "q": 2,
+            "s": 0.5992187478,
+            "steps": 1000
+          },
+          {
+            "cMin": 0.1233385332,
+            "deltaE": 0.1291882638,
+            "elapsedMs": 4.09,
+            "feasible": false,
+            "positive": true,
+            "q": 2.1,
+            "s": 0.5964920164,
+            "steps": 1007
+          },
+          {
+            "cMin": 0.1246407502,
+            "deltaE": 0.1138983163,
+            "elapsedMs": 4.13,
+            "feasible": false,
+            "positive": true,
+            "q": 2.2,
+            "s": 0.5939720076,
+            "steps": 1014
+          },
+          {
+            "cMin": 0.1258664794,
+            "deltaE": 0.0976842975,
+            "elapsedMs": 4.13,
+            "feasible": false,
+            "positive": true,
+            "q": 2.3,
+            "s": 0.5916348949,
+            "steps": 1020
+          },
+          {
+            "cMin": 0.1270233959,
+            "deltaE": 0.0805586076,
+            "elapsedMs": 4.19,
+            "feasible": false,
+            "positive": true,
+            "q": 2.4,
+            "s": 0.5894604639,
+            "steps": 1027
+          },
+          {
+            "cMin": 0.1281181169,
+            "deltaE": 0.0625321382,
+            "elapsedMs": 4.23,
+            "feasible": false,
+            "positive": true,
+            "q": 2.5,
+            "s": 0.5874313381,
+            "steps": 1034
+          },
+          {
+            "cMin": 0.1291563782,
+            "deltaE": 0.0436144066,
+            "elapsedMs": 4.28,
+            "feasible": false,
+            "positive": true,
+            "q": 2.6,
+            "s": 0.5855325534,
+            "steps": 1040
+          },
+          {
+            "cMin": 0.1301431709,
+            "deltaE": 0.0238136502,
+            "elapsedMs": 4.28,
+            "feasible": false,
+            "positive": true,
+            "q": 2.7,
+            "s": 0.5837512294,
+            "steps": 1047
+          },
+          {
+            "cMin": 0.1310828728,
+            "deltaE": 0.0031372228,
+            "elapsedMs": 4.31,
+            "feasible": false,
+            "positive": true,
+            "q": 2.8,
+            "s": 0.5820760945,
+            "steps": 1054
+          },
+          {
+            "cMin": 0.1319793355,
+            "deltaE": -0.0184084118,
+            "elapsedMs": 4.3,
+            "feasible": false,
+            "positive": false,
+            "q": 2.9,
+            "s": 0.5804973201,
+            "steps": 1061
+          },
+          {
+            "cMin": 0.1328359686,
+            "deltaE": -0.0408174857,
+            "elapsedMs": 4.33,
+            "feasible": false,
+            "positive": false,
+            "q": 3,
+            "s": 0.5790062543,
+            "steps": 1067
+          },
+          {
+            "cMin": 0.1336557931,
+            "deltaE": -0.0640849732,
+            "elapsedMs": 4.46,
+            "feasible": false,
+            "positive": false,
+            "q": 3.1,
+            "s": 0.5775953409,
+            "steps": 1074
+          },
+          {
+            "cMin": 0.1344415126,
+            "deltaE": -0.0882062847,
+            "elapsedMs": 4.4,
+            "feasible": false,
+            "positive": false,
+            "q": 3.2,
+            "s": 0.5762578248,
+            "steps": 1081
+          },
+          {
+            "cMin": 0.1351955471,
+            "deltaE": -0.1131773428,
+            "elapsedMs": 4.4,
+            "feasible": false,
+            "positive": false,
+            "q": 3.3,
+            "s": 0.5749877268,
+            "steps": 1088
+          },
+          {
+            "cMin": 0.1359200764,
+            "deltaE": -0.1389944483,
+            "elapsedMs": 4.45,
+            "feasible": false,
+            "positive": false,
+            "q": 3.4,
+            "s": 0.5737796925,
+            "steps": 1094
+          },
+          {
+            "cMin": 0.1366170581,
+            "deltaE": -0.1656543728,
+            "elapsedMs": 4.48,
+            "feasible": false,
+            "positive": false,
+            "q": 3.5,
+            "s": 0.5726290014,
+            "steps": 1101
+          },
+          {
+            "cMin": 0.1372882749,
+            "deltaE": -0.1931540977,
+            "elapsedMs": 4.51,
+            "feasible": false,
+            "positive": false,
+            "q": 3.6,
+            "s": 0.5715313502,
+            "steps": 1108
+          },
+          {
+            "cMin": 0.1379353429,
+            "deltaE": -0.2214909209,
+            "elapsedMs": 4.55,
+            "feasible": false,
+            "positive": false,
+            "q": 3.7,
+            "s": 0.5704828871,
+            "steps": 1115
+          },
+          {
+            "cMin": 0.1385597386,
+            "deltaE": -0.2506623531,
+            "elapsedMs": 4.59,
+            "feasible": false,
+            "positive": false,
+            "q": 3.8,
+            "s": 0.5694801116,
+            "steps": 1121
+          },
+          {
+            "cMin": 0.1391628007,
+            "deltaE": -0.28066623,
+            "elapsedMs": 4.61,
+            "feasible": false,
+            "positive": false,
+            "q": 3.9,
+            "s": 0.5685199227,
+            "steps": 1128
+          },
+          {
+            "cMin": 0.1397457657,
+            "deltaE": -0.3115004765,
+            "elapsedMs": 4.6,
+            "feasible": false,
+            "positive": false,
+            "q": 4,
+            "s": 0.5675994403,
+            "steps": 1135
+          }
+        ],
+        "cumulativeE": 0.720332191193,
+        "elapsedMs": 268.63,
+        "fineEvaluations": 1,
+        "fineTrace": [
+          {
+            "cMin": 0.1396958208,
+            "deltaE": -0.3110258335,
+            "elapsedMs": 70.74,
+            "feasible": false,
+            "positive": false,
+            "q": 4,
+            "s": 0.5670585899,
+            "steps": 3991
+          }
+        ],
+        "grid32": null,
+        "grid64": null,
+        "grids": {
+          "32": null,
+          "64": null
+        },
+        "message": "q∈[0,4] 内全程最低浓度仍低于 m；按规则拒收并保留原态。",
+        "ok": true,
+        "preservedState": {
+          "E": 0.720332191193,
+          "cMax": 0.778063557244,
+          "cMean": 0.410226309097,
+          "cMin": 0.180209258144,
+          "cMinI": 63,
+          "cMinJ": 63,
+          "cumulativeE": 0.720332191193,
+          "grid": 64,
+          "gridN": 64,
+          "history": [
+            {
+              "U": 0,
+              "accepted": true,
+              "action": "reset",
+              "cMin": 1,
+              "cumulativeE": 0,
+              "deltaE": 0,
+              "id": 1,
+              "m": 0,
+              "message": "已复位：c=s=1、E=0。",
+              "qStar": 0,
+              "s": 1,
+              "status": "reset",
+              "tau": 0,
+              "time": 1796957696
+            },
+            {
+              "U": 0.8,
+              "accepted": true,
+              "action": "solve",
+              "cMin": 0.18020926,
+              "cumulativeE": 0.7203321912,
+              "deltaE": 0.72033219,
+              "id": 2,
+              "m": 0.16,
+              "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+              "qStar": 0.779737,
+              "s": 0.82187962,
+              "status": "accepted",
+              "tau": 1.5,
+              "time": 1796957697
+            },
+            {
+              "U": 0.6,
+              "accepted": false,
+              "action": "solve",
+              "cMin": 1,
+              "cumulativeE": 0.7203321912,
+              "deltaE": 0,
+              "id": 3,
+              "m": 0.16,
+              "message": "q∈[0,4] 内全程最低浓度仍低于 m；按规则拒收并保留原态。",
+              "qStar": 0,
+              "s": 1,
+              "status": "no_feasible_q",
+              "tau": 1,
+              "time": 1796957697
+            }
+          ],
+          "restartPersisted": true,
+          "s": 0.821879615432
+        },
+        "qConstraint": null,
+        "qEconomic": 0.80557281,
+        "qStar": null,
+        "q_star": null,
+        "request": {
+          "U": 0.6,
+          "m": 0.16,
+          "qMax": 4,
+          "qMin": 0,
+          "tau": 1
+        },
+        "state": {
+          "E": 0.720332191193,
+          "grid": 64,
+          "note": "accepted state is committed only after success",
+          "s": 0.821879615432
+        },
+        "status": "no_feasible_q",
+        "table": [],
+        "valid": true
+      },
+      "wallMs": 269.6796840755269
+    },
+    {
+      "httpStatus": 200,
+      "method": "GET",
+      "name": "state_after_rejection",
+      "path": "/api/state",
+      "response": {
+        "E": 0.720332191193,
+        "cMax": 0.778063557244,
+        "cMean": 0.410226309097,
+        "cMin": 0.180209258144,
+        "cMinI": 63,
+        "cMinJ": 63,
+        "cumulativeE": 0.720332191193,
+        "grid": 64,
+        "gridN": 64,
+        "history": [
+          {
+            "U": 0,
+            "accepted": true,
+            "action": "reset",
+            "cMin": 1,
+            "cumulativeE": 0,
+            "deltaE": 0,
+            "id": 1,
+            "m": 0,
+            "message": "已复位：c=s=1、E=0。",
+            "qStar": 0,
+            "s": 1,
+            "status": "reset",
+            "tau": 0,
+            "time": 1796957696
+          },
+          {
+            "U": 0.8,
+            "accepted": true,
+            "action": "solve",
+            "cMin": 0.18020926,
+            "cumulativeE": 0.7203321912,
+            "deltaE": 0.72033219,
+            "id": 2,
+            "m": 0.16,
+            "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+            "qStar": 0.779737,
+            "s": 0.82187962,
+            "status": "accepted",
+            "tau": 1.5,
+            "time": 1796957697
+          },
+          {
+            "U": 0.6,
+            "accepted": false,
+            "action": "solve",
+            "cMin": 1,
+            "cumulativeE": 0.7203321912,
+            "deltaE": 0,
+            "id": 3,
+            "m": 0.16,
+            "message": "q∈[0,4] 内全程最低浓度仍低于 m；按规则拒收并保留原态。",
+            "qStar": 0,
+            "s": 1,
+            "status": "no_feasible_q",
+            "tau": 1,
+            "time": 1796957697
+          }
+        ],
+        "restartPersisted": true,
+        "s": 0.821879615432
+      },
+      "wallMs": 0.6354280048981309
+    },
+    {
+      "httpStatus": 200,
+      "method": "POST",
+      "name": "refill_tank",
+      "path": "/api/refill",
+      "response": {
+        "accepted": true,
+        "action": "refill",
+        "ok": true,
+        "state": {
+          "E": 0.720332191193,
+          "cMax": 0.778063557244,
+          "cMean": 0.410226309097,
+          "cMin": 0.180209258144,
+          "cMinI": 63,
+          "cMinJ": 63,
+          "cumulativeE": 0.720332191193,
+          "grid": 64,
+          "gridN": 64,
+          "history": [
+            {
+              "U": 0,
+              "accepted": true,
+              "action": "reset",
+              "cMin": 1,
+              "cumulativeE": 0,
+              "deltaE": 0,
+              "id": 1,
+              "m": 0,
+              "message": "已复位：c=s=1、E=0。",
+              "qStar": 0,
+              "s": 1,
+              "status": "reset",
+              "tau": 0,
+              "time": 1796957696
+            },
+            {
+              "U": 0.8,
+              "accepted": true,
+              "action": "solve",
+              "cMin": 0.18020926,
+              "cumulativeE": 0.7203321912,
+              "deltaE": 0.72033219,
+              "id": 2,
+              "m": 0.16,
+              "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+              "qStar": 0.779737,
+              "s": 0.82187962,
+              "status": "accepted",
+              "tau": 1.5,
+              "time": 1796957697
+            },
+            {
+              "U": 0.6,
+              "accepted": false,
+              "action": "solve",
+              "cMin": 1,
+              "cumulativeE": 0.7203321912,
+              "deltaE": 0,
+              "id": 3,
+              "m": 0.16,
+              "message": "q∈[0,4] 内全程最低浓度仍低于 m；按规则拒收并保留原态。",
+              "qStar": 0,
+              "s": 1,
+              "status": "no_feasible_q",
+              "tau": 1,
+              "time": 1796957697
+            },
+            {
+              "U": 0,
+              "accepted": true,
+              "action": "refill_tank",
+              "cMin": 1,
+              "cumulativeE": 0.7203321912,
+              "deltaE": 0,
+              "id": 4,
+              "m": 0,
+              "message": "补罐完成：s=1，毡内 c 场与累计 E 保留。",
+              "qStar": 0,
+              "s": 1,
+              "status": "refilled",
+              "tau": 0,
+              "time": 1796957697
+            }
+          ],
+          "restartPersisted": true,
+          "s": 1
+        }
+      },
+      "wallMs": 0.9305840358138084
+    },
+    {
+      "httpStatus": 200,
+      "method": "GET",
+      "name": "state_after_refill",
+      "path": "/api/state",
+      "response": {
+        "E": 0.720332191193,
+        "cMax": 0.778063557244,
+        "cMean": 0.410226309097,
+        "cMin": 0.180209258144,
+        "cMinI": 63,
+        "cMinJ": 63,
+        "cumulativeE": 0.720332191193,
+        "grid": 64,
+        "gridN": 64,
+        "history": [
+          {
+            "U": 0,
+            "accepted": true,
+            "action": "reset",
+            "cMin": 1,
+            "cumulativeE": 0,
+            "deltaE": 0,
+            "id": 1,
+            "m": 0,
+            "message": "已复位：c=s=1、E=0。",
+            "qStar": 0,
+            "s": 1,
+            "status": "reset",
+            "tau": 0,
+            "time": 1796957696
+          },
+          {
+            "U": 0.8,
+            "accepted": true,
+            "action": "solve",
+            "cMin": 0.18020926,
+            "cumulativeE": 0.7203321912,
+            "deltaE": 0.72033219,
+            "id": 2,
+            "m": 0.16,
+            "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+            "qStar": 0.779737,
+            "s": 0.82187962,
+            "status": "accepted",
+            "tau": 1.5,
+            "time": 1796957697
+          },
+          {
+            "U": 0.6,
+            "accepted": false,
+            "action": "solve",
+            "cMin": 1,
+            "cumulativeE": 0.7203321912,
+            "deltaE": 0,
+            "id": 3,
+            "m": 0.16,
+            "message": "q∈[0,4] 内全程最低浓度仍低于 m；按规则拒收并保留原态。",
+            "qStar": 0,
+            "s": 1,
+            "status": "no_feasible_q",
+            "tau": 1,
+            "time": 1796957697
+          },
+          {
+            "U": 0,
+            "accepted": true,
+            "action": "refill_tank",
+            "cMin": 1,
+            "cumulativeE": 0.7203321912,
+            "deltaE": 0,
+            "id": 4,
+            "m": 0,
+            "message": "补罐完成：s=1，毡内 c 场与累计 E 保留。",
+            "qStar": 0,
+            "s": 1,
+            "status": "refilled",
+            "tau": 0,
+            "time": 1796957697
+          }
+        ],
+        "restartPersisted": true,
+        "s": 1
+      },
+      "wallMs": 0.6923249457031488
+    },
+    {
+      "httpStatus": 200,
+      "method": "POST",
+      "name": "solve_refill_0.8_1",
+      "path": "/api/solve",
+      "response": {
+        "accepted": true,
+        "coarseScan": [
+          {
+            "cMin": 0.0909707399,
+            "deltaE": 0.2114492893,
+            "elapsedMs": 3.86,
+            "feasible": false,
+            "positive": true,
+            "q": 0,
+            "s": 1,
+            "steps": 865
+          },
+          {
+            "cMin": 0.0972205785,
+            "deltaE": 0.228273869,
+            "elapsedMs": 3.94,
+            "feasible": false,
+            "positive": true,
+            "q": 0.1,
+            "s": 0.9659973626,
+            "steps": 871
+          },
+          {
+            "cMin": 0.1041952277,
+            "deltaE": 0.2433394021,
+            "elapsedMs": 3.82,
+            "feasible": false,
+            "positive": true,
+            "q": 0.2,
+            "s": 0.9347305732,
+            "steps": 878
+          },
+          {
+            "cMin": 0.1117456708,
+            "deltaE": 0.2565658943,
+            "elapsedMs": 3.92,
+            "feasible": false,
+            "positive": true,
+            "q": 0.3,
+            "s": 0.9064289703,
+            "steps": 885
+          },
+          {
+            "cMin": 0.119655029,
+            "deltaE": 0.2678821653,
+            "elapsedMs": 3.69,
+            "feasible": false,
+            "positive": true,
+            "q": 0.4,
+            "s": 0.8812419733,
+            "steps": 892
+          },
+          {
+            "cMin": 0.1276715059,
+            "deltaE": 0.2772403404,
+            "elapsedMs": 3.67,
+            "feasible": false,
+            "positive": true,
+            "q": 0.5,
+            "s": 0.8591910095,
+            "steps": 898
+          },
+          {
+            "cMin": 0.1355468904,
+            "deltaE": 0.2846258415,
+            "elapsedMs": 3.72,
+            "feasible": false,
+            "positive": true,
+            "q": 0.6,
+            "s": 0.8401541786,
+            "steps": 905
+          },
+          {
+            "cMin": 0.1430699788,
+            "deltaE": 0.2900610254,
+            "elapsedMs": 3.86,
+            "feasible": false,
+            "positive": true,
+            "q": 0.7,
+            "s": 0.8238850769,
+            "steps": 912
+          },
+          {
+            "cMin": 0.1500880291,
+            "deltaE": 0.2936018272,
+            "elapsedMs": 3.95,
+            "feasible": false,
+            "positive": true,
+            "q": 0.8,
+            "s": 0.8100551943,
+            "steps": 919
+          },
+          {
+            "cMin": 0.1565134731,
+            "deltaE": 0.2953297509,
+            "elapsedMs": 4.94,
+            "feasible": false,
+            "positive": true,
+            "q": 0.9,
+            "s": 0.7983034589,
+            "steps": 925
+          },
+          {
+            "cMin": 0.1595345791,
+            "deltaE": 0.295341576,
+            "elapsedMs": 4.31,
+            "feasible": false,
+            "positive": true,
+            "q": 1,
+            "s": 0.7882788996,
+            "steps": 932
+          },
+          {
+            "cMin": 0.1613608166,
+            "deltaE": 0.2937397487,
+            "elapsedMs": 4.15,
+            "feasible": true,
+            "positive": true,
+            "q": 1.1,
+            "s": 0.7796683837,
+            "steps": 939
+          },
+          {
+            "cMin": 0.1627233468,
+            "deltaE": 0.2906245173,
+            "elapsedMs": 3.87,
+            "feasible": true,
+            "positive": true,
+            "q": 1.2,
+            "s": 0.772209096,
+            "steps": 946
+          },
+          {
+            "cMin": 0.163790261,
+            "deltaE": 0.2860888732,
+            "elapsedMs": 4.44,
+            "feasible": true,
+            "positive": true,
+            "q": 1.3,
+            "s": 0.7656890381,
+            "steps": 952
+          },
+          {
+            "cMin": 0.1646543565,
+            "deltaE": 0.2802157523,
+            "elapsedMs": 4.36,
+            "feasible": true,
+            "positive": true,
+            "q": 1.4,
+            "s": 0.7599409246,
+            "steps": 959
+          },
+          {
+            "cMin": 0.1653719524,
+            "deltaE": 0.2730774419,
+            "elapsedMs": 3.96,
+            "feasible": true,
+            "positive": true,
+            "q": 1.5,
+            "s": 0.7548334421,
+            "steps": 966
+          },
+          {
+            "cMin": 0.165979809,
+            "deltaE": 0.2647358849,
+            "elapsedMs": 3.98,
+            "feasible": true,
+            "positive": true,
+            "q": 1.6,
+            "s": 0.7502630456,
+            "steps": 972
+          },
+          {
+            "cMin": 0.1665030449,
+            "deltaE": 0.2552435932,
+            "elapsedMs": 4,
+            "feasible": true,
+            "positive": true,
+            "q": 1.7,
+            "s": 0.746147268,
+            "steps": 979
+          },
+          {
+            "cMin": 0.166959471,
+            "deltaE": 0.2446451068,
+            "elapsedMs": 4.03,
+            "feasible": true,
+            "positive": true,
+            "q": 1.8,
+            "s": 0.7424194969,
+            "steps": 986
+          },
+          {
+            "cMin": 0.1673620632,
+            "deltaE": 0.2329780909,
+            "elapsedMs": 4.1,
+            "feasible": true,
+            "positive": true,
+            "q": 1.9,
+            "s": 0.7390253976,
+            "steps": 993
+          },
+          {
+            "cMin": 0.1677204797,
+            "deltaE": 0.220274525,
+            "elapsedMs": 4.11,
+            "feasible": true,
+            "positive": true,
+            "q": 2,
+            "s": 0.7359202014,
+            "steps": 999
+          },
+          {
+            "cMin": 0.1680423738,
+            "deltaE": 0.2065615159,
+            "elapsedMs": 4.09,
+            "feasible": true,
+            "positive": true,
+            "q": 2.1,
+            "s": 0.7330668283,
+            "steps": 1006
+          },
+          {
+            "cMin": 0.1683334245,
+            "deltaE": 0.191862319,
+            "elapsedMs": 4.13,
+            "feasible": true,
+            "positive": true,
+            "q": 2.2,
+            "s": 0.7304342323,
+            "steps": 1013
+          },
+          {
+            "cMin": 0.1685983931,
+            "deltaE": 0.1761968555,
+            "elapsedMs": 4.35,
+            "feasible": true,
+            "positive": true,
+            "q": 2.3,
+            "s": 0.7279963238,
+            "steps": 1020
+          },
+          {
+            "cMin": 0.1688406813,
+            "deltaE": 0.1595823301,
+            "elapsedMs": 4.18,
+            "feasible": true,
+            "positive": true,
+            "q": 2.4,
+            "s": 0.7257309944,
+            "steps": 1026
+          },
+          {
+            "cMin": 0.1690637048,
+            "deltaE": 0.1420335308,
+            "elapsedMs": 4.4,
+            "feasible": true,
+            "positive": true,
+            "q": 2.5,
+            "s": 0.7236194784,
+            "steps": 1033
+          },
+          {
+            "cMin": 0.1692697433,
+            "deltaE": 0.1235634172,
+            "elapsedMs": 4.43,
+            "feasible": true,
+            "positive": true,
+            "q": 2.6,
+            "s": 0.721645625,
+            "steps": 1040
+          },
+          {
+            "cMin": 0.1694609219,
+            "deltaE": 0.104183275,
+            "elapsedMs": 4.4,
+            "feasible": true,
+            "positive": true,
+            "q": 2.7,
+            "s": 0.7197955306,
+            "steps": 1047
+          },
+          {
+            "cMin": 0.169638828,
+            "deltaE": 0.0839030387,
+            "elapsedMs": 4.67,
+            "feasible": true,
+            "positive": true,
+            "q": 2.8,
+            "s": 0.7180571191,
+            "steps": 1053
+          },
+          {
+            "cMin": 0.169805088,
+            "deltaE": 0.0627313521,
+            "elapsedMs": 4.71,
+            "feasible": true,
+            "positive": true,
+            "q": 2.9,
+            "s": 0.7164199366,
+            "steps": 1060
+          },
+          {
+            "cMin": 0.1699609732,
+            "deltaE": 0.0406759581,
+            "elapsedMs": 4.77,
+            "feasible": true,
+            "positive": true,
+            "q": 3,
+            "s": 0.7148747661,
+            "steps": 1067
+          },
+          {
+            "cMin": 0.1701075225,
+            "deltaE": 0.0177436958,
+            "elapsedMs": 4.72,
+            "feasible": true,
+            "positive": true,
+            "q": 3.1,
+            "s": 0.7134135233,
+            "steps": 1074
+          },
+          {
+            "cMin": 0.1702454171,
+            "deltaE": -0.0060593078,
+            "elapsedMs": 4.87,
+            "feasible": true,
+            "positive": false,
+            "q": 3.2,
+            "s": 0.7120290462,
+            "steps": 1080
+          },
+          {
+            "cMin": 0.1703758436,
+            "deltaE": -0.0307276809,
+            "elapsedMs": 4.68,
+            "feasible": true,
+            "positive": false,
+            "q": 3.3,
+            "s": 0.7107150506,
+            "steps": 1087
+          },
+          {
+            "cMin": 0.1704991456,
+            "deltaE": -0.0562565068,
+            "elapsedMs": 4.76,
+            "feasible": true,
+            "positive": false,
+            "q": 3.4,
+            "s": 0.7094658806,
+            "steps": 1094
+          },
+          {
+            "cMin": 0.1706160954,
+            "deltaE": -0.0826413602,
+            "elapsedMs": 4.79,
+            "feasible": true,
+            "positive": false,
+            "q": 3.5,
+            "s": 0.7082764826,
+            "steps": 1100
+          },
+          {
+            "cMin": 0.1707274788,
+            "deltaE": -0.1098783523,
+            "elapsedMs": 4.9,
+            "feasible": true,
+            "positive": false,
+            "q": 3.6,
+            "s": 0.7071423932,
+            "steps": 1107
+          },
+          {
+            "cMin": 0.1708333206,
+            "deltaE": -0.1379638653,
+            "elapsedMs": 5.09,
+            "feasible": true,
+            "positive": false,
+            "q": 3.7,
+            "s": 0.706059537,
+            "steps": 1114
+          },
+          {
+            "cMin": 0.1709343452,
+            "deltaE": -0.1668946501,
+            "elapsedMs": 5.11,
+            "feasible": true,
+            "positive": false,
+            "q": 3.8,
+            "s": 0.7050242599,
+            "steps": 1121
+          },
+          {
+            "cMin": 0.1710308824,
+            "deltaE": -0.1966677177,
+            "elapsedMs": 5.08,
+            "feasible": true,
+            "positive": false,
+            "q": 3.9,
+            "s": 0.7040332364,
+            "steps": 1127
+          },
+          {
+            "cMin": 0.1711232065,
+            "deltaE": -0.2272804442,
+            "elapsedMs": 4.96,
+            "feasible": true,
+            "positive": false,
+            "q": 4,
+            "s": 0.703083514,
+            "steps": 1134
+          }
+        ],
+        "committedState": {
+          "E": 1.015552693439,
+          "cMax": 0.762057038512,
+          "cMean": 0.419716774715,
+          "cMin": 0.164913241335,
+          "cMinI": 63,
+          "cMinJ": 63,
+          "cumulativeE": 1.015552693439,
+          "grid": 64,
+          "gridN": 64,
+          "history": [
+            {
+              "U": 0,
+              "accepted": true,
+              "action": "reset",
+              "cMin": 1,
+              "cumulativeE": 0,
+              "deltaE": 0,
+              "id": 1,
+              "m": 0,
+              "message": "已复位：c=s=1、E=0。",
+              "qStar": 0,
+              "s": 1,
+              "status": "reset",
+              "tau": 0,
+              "time": 1796957696
+            },
+            {
+              "U": 0.8,
+              "accepted": true,
+              "action": "solve",
+              "cMin": 0.18020926,
+              "cumulativeE": 0.7203321912,
+              "deltaE": 0.72033219,
+              "id": 2,
+              "m": 0.16,
+              "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+              "qStar": 0.779737,
+              "s": 0.82187962,
+              "status": "accepted",
+              "tau": 1.5,
+              "time": 1796957697
+            },
+            {
+              "U": 0.6,
+              "accepted": false,
+              "action": "solve",
+              "cMin": 1,
+              "cumulativeE": 0.7203321912,
+              "deltaE": 0,
+              "id": 3,
+              "m": 0.16,
+              "message": "q∈[0,4] 内全程最低浓度仍低于 m；按规则拒收并保留原态。",
+              "qStar": 0,
+              "s": 1,
+              "status": "no_feasible_q",
+              "tau": 1,
+              "time": 1796957697
+            },
+            {
+              "U": 0,
+              "accepted": true,
+              "action": "refill_tank",
+              "cMin": 1,
+              "cumulativeE": 0.7203321912,
+              "deltaE": 0,
+              "id": 4,
+              "m": 0,
+              "message": "补罐完成：s=1，毡内 c 场与累计 E 保留。",
+              "qStar": 0,
+              "s": 1,
+              "status": "refilled",
+              "tau": 0,
+              "time": 1796957697
+            },
+            {
+              "U": 0.8,
+              "accepted": true,
+              "action": "solve",
+              "cMin": 0.1602045,
+              "cumulativeE": 1.0155526934,
+              "deltaE": 0.2952205,
+              "id": 5,
+              "m": 0.16,
+              "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+              "qStar": 1.05,
+              "s": 0.78317945,
+              "status": "accepted",
+              "tau": 1,
+              "time": 1796957698
+            }
+          ],
+          "restartPersisted": true,
+          "s": 0.783179453287
+        },
+        "cumulativeE": 1.015552693439,
+        "elapsedMs": 608.54,
+        "fineEvaluations": 5,
+        "fineTrace": [
+          {
+            "cMin": 0.1592129599,
+            "deltaE": 0.2958087157,
+            "elapsedMs": 63.13,
+            "feasible": false,
+            "positive": true,
+            "q": 1,
+            "s": 0.7876508429,
+            "steps": 3586
+          },
+          {
+            "cMin": 0.1610498384,
+            "deltaE": 0.2942395683,
+            "elapsedMs": 63.46,
+            "feasible": true,
+            "positive": true,
+            "q": 1.1,
+            "s": 0.7790285544,
+            "steps": 3600
+          },
+          {
+            "cMin": 0.1602045038,
+            "deltaE": 0.2952205022,
+            "elapsedMs": 65.86,
+            "feasible": true,
+            "positive": true,
+            "q": 1.05,
+            "s": 0.7831794533,
+            "steps": 3593
+          },
+          {
+            "cMin": 0.1597296293,
+            "deltaE": 0.2955644976,
+            "elapsedMs": 69.14,
+            "feasible": false,
+            "positive": true,
+            "q": 1.025,
+            "s": 0.7853729714,
+            "steps": 3590
+          },
+          {
+            "cMin": 0.1599719176,
+            "deltaE": 0.2954048728,
+            "elapsedMs": 66.27,
+            "feasible": false,
+            "positive": true,
+            "q": 1.0375,
+            "s": 0.78426594,
+            "steps": 3591
+          }
+        ],
+        "grid32": {
+          "cMin": 0.160521220821,
+          "cMinFinal": 0.164991566442,
+          "cMinI": 31,
+          "cMinJ": 31,
+          "cMinTime": 0.4171123,
+          "conservationError": 3.55e-15,
+          "deltaE": 0.294735994985,
+          "elapsedMs": 4.192,
+          "n": 32,
+          "q": 1.05,
+          "reactionIntegral": 0.423544993732,
+          "s": 0.783814530723,
+          "steps": 935,
+          "totalE": 0.294735994985
+        },
+        "grid64": {
+          "cMin": 0.160204503839,
+          "cMinFinal": 0.164913241335,
+          "cMinI": 63,
+          "cMinJ": 63,
+          "cMinTime": 0.41942666,
+          "conservationError": 5.77e-15,
+          "deltaE": 0.295220502246,
+          "elapsedMs": 65.364,
+          "n": 64,
+          "q": 1.05,
+          "reactionIntegral": 0.424150627808,
+          "s": 0.783179453287,
+          "steps": 3593,
+          "totalE": 1.015552693439
+        },
+        "grids": {
+          "32": {
+            "cMin": 0.160521220821,
+            "cMinFinal": 0.164991566442,
+            "cMinI": 31,
+            "cMinJ": 31,
+            "cMinTime": 0.4171123,
+            "conservationError": 3.55e-15,
+            "deltaE": 0.294735994985,
+            "elapsedMs": 4.192,
+            "n": 32,
+            "q": 1.05,
+            "reactionIntegral": 0.423544993732,
+            "s": 0.783814530723,
+            "steps": 935,
+            "totalE": 0.294735994985
+          },
+          "64": {
+            "cMin": 0.160204503839,
+            "cMinFinal": 0.164913241335,
+            "cMinI": 63,
+            "cMinJ": 63,
+            "cMinTime": 0.41942666,
+            "conservationError": 5.77e-15,
+            "deltaE": 0.295220502246,
+            "elapsedMs": 65.364,
+            "n": 64,
+            "q": 1.05,
+            "reactionIntegral": 0.424150627808,
+            "s": 0.783179453287,
+            "steps": 3593,
+            "totalE": 1.015552693439
+          }
+        },
+        "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+        "ok": true,
+        "qConstraint": 1.05,
+        "qEconomic": 0.95147084,
+        "qStar": 1.05,
+        "q_star": 1.05,
+        "request": {
+          "U": 0.8,
+          "m": 0.16,
+          "qMax": 4,
+          "qMin": 0,
+          "tau": 1
+        },
+        "state": {
+          "E": 1.015552693439,
+          "grid": 64,
+          "note": "accepted state is committed only after success",
+          "s": 0.783179453287
+        },
+        "status": "accepted",
+        "table": [
+          {
+            "cMin": 0.160521220821,
+            "deltaE": 0.294735994985,
+            "n": 32,
+            "s": 0.783814530723
+          },
+          {
+            "cMin": 0.160204503839,
+            "deltaE": 0.295220502246,
+            "n": 64,
+            "s": 0.783179453287
+          }
+        ],
+        "valid": true
+      },
+      "wallMs": 609.8904310492799
+    },
+    {
+      "httpStatus": 200,
+      "method": "GET",
+      "name": "state_after_final",
+      "path": "/api/state",
+      "response": {
+        "E": 1.015552693439,
+        "cMax": 0.762057038512,
+        "cMean": 0.419716774715,
+        "cMin": 0.164913241335,
+        "cMinI": 63,
+        "cMinJ": 63,
+        "cumulativeE": 1.015552693439,
+        "grid": 64,
+        "gridN": 64,
+        "history": [
+          {
+            "U": 0,
+            "accepted": true,
+            "action": "reset",
+            "cMin": 1,
+            "cumulativeE": 0,
+            "deltaE": 0,
+            "id": 1,
+            "m": 0,
+            "message": "已复位：c=s=1、E=0。",
+            "qStar": 0,
+            "s": 1,
+            "status": "reset",
+            "tau": 0,
+            "time": 1796957696
+          },
+          {
+            "U": 0.8,
+            "accepted": true,
+            "action": "solve",
+            "cMin": 0.18020926,
+            "cumulativeE": 0.7203321912,
+            "deltaE": 0.72033219,
+            "id": 2,
+            "m": 0.16,
+            "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+            "qStar": 0.779737,
+            "s": 0.82187962,
+            "status": "accepted",
+            "tau": 1.5,
+            "time": 1796957697
+          },
+          {
+            "U": 0.6,
+            "accepted": false,
+            "action": "solve",
+            "cMin": 1,
+            "cumulativeE": 0.7203321912,
+            "deltaE": 0,
+            "id": 3,
+            "m": 0.16,
+            "message": "q∈[0,4] 内全程最低浓度仍低于 m；按规则拒收并保留原态。",
+            "qStar": 0,
+            "s": 1,
+            "status": "no_feasible_q",
+            "tau": 1,
+            "time": 1796957697
+          },
+          {
+            "U": 0,
+            "accepted": true,
+            "action": "refill_tank",
+            "cMin": 1,
+            "cumulativeE": 0.7203321912,
+            "deltaE": 0,
+            "id": 4,
+            "m": 0,
+            "message": "补罐完成：s=1，毡内 c 场与累计 E 保留。",
+            "qStar": 0,
+            "s": 1,
+            "status": "refilled",
+            "tau": 0,
+            "time": 1796957697
+          },
+          {
+            "U": 0.8,
+            "accepted": true,
+            "action": "solve",
+            "cMin": 0.1602045,
+            "cumulativeE": 1.0155526934,
+            "deltaE": 0.2952205,
+            "id": 5,
+            "m": 0.16,
+            "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+            "qStar": 1.05,
+            "s": 0.78317945,
+            "status": "accepted",
+            "tau": 1,
+            "time": 1796957698
+          }
+        ],
+        "restartPersisted": true,
+        "s": 0.783179453287
+      },
+      "wallMs": 0.6335539510473609
+    }
+  ],
+  "health": {
+    "grids": [
+      32,
+      64
+    ],
+    "ok": true,
+    "qRange": [
+      0,
+      4
+    ],
+    "service": "flow-distribution-console",
+    "state": {
+      "E": 0,
+      "cMax": 1,
+      "cMean": 1,
+      "cMin": 1,
+      "cMinI": 0,
+      "cMinJ": 0,
+      "cumulativeE": 0,
+      "grid": 64,
+      "gridN": 64,
+      "history": [],
+      "restartPersisted": false,
+      "s": 1
+    },
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "allPass": true,
+  "anchors": {
+    "continuation": {
+      "accepted": false,
+      "status": "no_feasible_q"
+    },
+    "finalState": {
+      "E": 1.015552693439,
+      "cMax": 0.762057038512,
+      "cMean": 0.419716774715,
+      "cMin": 0.164913241335,
+      "cMinI": 63,
+      "cMinJ": 63,
+      "cumulativeE": 1.015552693439,
+      "grid": 64,
+      "gridN": 64,
+      "history": [
+        {
+          "U": 0,
+          "accepted": true,
+          "action": "reset",
+          "cMin": 1,
+          "cumulativeE": 0,
+          "deltaE": 0,
+          "id": 1,
+          "m": 0,
+          "message": "已复位：c=s=1、E=0。",
+          "qStar": 0,
+          "s": 1,
+          "status": "reset",
+          "tau": 0,
+          "time": 1796957696
+        },
+        {
+          "U": 0.8,
+          "accepted": true,
+          "action": "solve",
+          "cMin": 0.18020926,
+          "cumulativeE": 0.7203321912,
+          "deltaE": 0.72033219,
+          "id": 2,
+          "m": 0.16,
+          "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+          "qStar": 0.779737,
+          "s": 0.82187962,
+          "status": "accepted",
+          "tau": 1.5,
+          "time": 1796957697
+        },
+        {
+          "U": 0.6,
+          "accepted": false,
+          "action": "solve",
+          "cMin": 1,
+          "cumulativeE": 0.7203321912,
+          "deltaE": 0,
+          "id": 3,
+          "m": 0.16,
+          "message": "q∈[0,4] 内全程最低浓度仍低于 m；按规则拒收并保留原态。",
+          "qStar": 0,
+          "s": 1,
+          "status": "no_feasible_q",
+          "tau": 1,
+          "time": 1796957697
+        },
+        {
+          "U": 0,
+          "accepted": true,
+          "action": "refill_tank",
+          "cMin": 1,
+          "cumulativeE": 0.7203321912,
+          "deltaE": 0,
+          "id": 4,
+          "m": 0,
+          "message": "补罐完成：s=1，毡内 c 场与累计 E 保留。",
+          "qStar": 0,
+          "s": 1,
+          "status": "refilled",
+          "tau": 0,
+          "time": 1796957697
+        },
+        {
+          "U": 0.8,
+          "accepted": true,
+          "action": "solve",
+          "cMin": 0.1602045,
+          "cumulativeE": 1.0155526934,
+          "deltaE": 0.2952205,
+          "id": 5,
+          "m": 0.16,
+          "message": "已求得满足全程 c≥m 且 ΔE 为正的最大收益配流；细格状态与累 E 已保存。",
+          "qStar": 1.05,
+          "s": 0.78317945,
+          "status": "accepted",
+          "tau": 1,
+          "time": 1796957698
+        }
+      ],
+      "restartPersisted": true,
+      "s": 0.783179453287
+    },
+    "first": {
+      "grid32": {
+        "cMin": 0.180276185027,
+        "cMinFinal": 0.180276185027,
+        "cMinI": 31,
+        "cMinJ": 31,
+        "cMinTime": 1.5,
+        "conservationError": 2.66e-15,
+        "deltaE": 0.720004527887,
+        "elapsedMs": 5.707,
+        "n": 32,
+        "q": 0.7797368877,
+        "reactionIntegral": 0.945604880905,
+        "s": 0.822379228242,
+        "steps": 1376,
+        "totalE": 0.720004527887
+      },
+      "grid64": {
+        "cMin": 0.180209258144,
+        "cMinFinal": 0.180209258144,
+        "cMinI": 63,
+        "cMinJ": 63,
+        "cMinTime": 1.5,
+        "conservationError": 2.22e-15,
+        "deltaE": 0.720332191193,
+        "elapsedMs": 88.275,
+        "n": 64,
+        "q": 0.7797368877,
+        "reactionIntegral": 0.946014460038,
+        "s": 0.821879615432,
+        "steps": 5335,
+        "totalE": 0.720332191193
+      },
+      "qStar": 0.77973689
+    },
+    "refill": {
+      "grid32": {
+        "cMin": 0.160521220821,
+        "cMinFinal": 0.164991566442,
+        "cMinI": 31,
+        "cMinJ": 31,
+        "cMinTime": 0.4171123,
+        "conservationError": 3.55e-15,
+        "deltaE": 0.294735994985,
+        "elapsedMs": 4.192,
+        "n": 32,
+        "q": 1.05,
+        "reactionIntegral": 0.423544993732,
+        "s": 0.783814530723,
+        "steps": 935,
+        "totalE": 0.294735994985
+      },
+      "grid64": {
+        "cMin": 0.160204503839,
+        "cMinFinal": 0.164913241335,
+        "cMinI": 63,
+        "cMinJ": 63,
+        "cMinTime": 0.41942666,
+        "conservationError": 5.77e-15,
+        "deltaE": 0.295220502246,
+        "elapsedMs": 65.364,
+        "n": 64,
+        "q": 1.05,
+        "reactionIntegral": 0.424150627808,
+        "s": 0.783179453287,
+        "steps": 3593,
+        "totalE": 1.015552693439
+      },
+      "qStar": 1.05
+    }
+  },
+  "checks": [
+    {
+      "actual": true,
+      "detail": "status=accepted",
+      "expected": true,
+      "name": "first accepted",
+      "pass": true,
+      "tolerance": null
+    },
+    {
+      "actual": 0.77973689,
+      "detail": "qStar=0.779737",
+      "expected": 0.78,
+      "name": "first q*=0.78 ±0.02",
+      "pass": true,
+      "tolerance": 0.02
+    },
+    {
+      "actual": 0.720332191193,
+      "detail": "N64 deltaE=0.720332191; N32=0.720004528",
+      "expected": 0.721,
+      "name": "first fine ΔE=0.721 ±0.006",
+      "pass": true,
+      "tolerance": 0.006
+    },
+    {
+      "actual": 0.821879615432,
+      "detail": "N64 s=0.821879615; N32=0.822379228",
+      "expected": 0.822,
+      "name": "first fine s=0.822 ±0.006",
+      "pass": true,
+      "tolerance": 0.006
+    },
+    {
+      "actual": null,
+      "detail": "err32=2.660e-15, err64=2.220e-15",
+      "expected": null,
+      "name": "first 32/64 conservation <=1e-7",
+      "pass": true,
+      "tolerance": null
+    },
+    {
+      "actual": 867.48,
+      "detail": "elapsedMs=867.5",
+      "expected": 1500,
+      "name": "first backend elapsed <=1500 ms",
+      "pass": true,
+      "tolerance": null
+    },
+    {
+      "actual": false,
+      "detail": "accepted=False, status=no_feasible_q",
+      "expected": false,
+      "name": "continuation rejected",
+      "pass": true,
+      "tolerance": null
+    },
+    {
+      "actual": null,
+      "detail": "before E=0.720332191193 s=0.821879615432 cMin=0.180209258144; after E=0.720332191193 s=0.821879615432 cMin=0.180209258144",
+      "expected": null,
+      "name": "rejection preserves c/s/E",
+      "pass": true,
+      "tolerance": null
+    },
+    {
+      "actual": null,
+      "detail": "refill s=1, E=0.720332191193, cMin=0.180209258144",
+      "expected": null,
+      "name": "refill sets s=1 and retains E/c",
+      "pass": true,
+      "tolerance": null
+    },
+    {
+      "actual": true,
+      "detail": "status=accepted",
+      "expected": true,
+      "name": "final accepted",
+      "pass": true,
+      "tolerance": null
+    },
+    {
+      "actual": 1.05,
+      "detail": "qStar=1.050000",
+      "expected": 1.05,
+      "name": "refill q*=1.05 ±0.02",
+      "pass": true,
+      "tolerance": 0.02
+    },
+    {
+      "actual": 0.295220502246,
+      "detail": "N64 deltaE=0.295220502; N32=0.294735995",
+      "expected": 0.296,
+      "name": "refill ΔE=0.296 ±0.006",
+      "pass": true,
+      "tolerance": 0.006
+    },
+    {
+      "actual": 0.783179453287,
+      "detail": "N64 s=0.783179453; N32=0.783814531",
+      "expected": 0.783,
+      "name": "refill s=0.783 ±0.006",
+      "pass": true,
+      "tolerance": 0.006
+    },
+    {
+      "actual": null,
+      "detail": "N64 cMin=0.160204504",
+      "expected": null,
+      "name": "final cMin >= m",
+      "pass": true,
+      "tolerance": null
+    },
+    {
+      "actual": null,
+      "detail": "err32=3.550e-15, err64=5.770e-15",
+      "expected": null,
+      "name": "final conservation <=1e-7",
+      "pass": true,
+      "tolerance": null
+    },
+    {
+      "actual": 608.54,
+      "detail": "elapsedMs=608.5",
+      "expected": 1500,
+      "name": "final backend elapsed <=1500 ms",
+      "pass": true,
+      "tolerance": null
+    }
+  ]
+}

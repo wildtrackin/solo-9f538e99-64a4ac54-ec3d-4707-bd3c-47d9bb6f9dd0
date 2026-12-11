@@ -1,0 +1,12 @@
+.git
+.gitignore
+build/
+data/
+*.bin
+*.tmp
+*.o
+*.obj
+/tmp/
+evidence/
+scripts/
+README.md

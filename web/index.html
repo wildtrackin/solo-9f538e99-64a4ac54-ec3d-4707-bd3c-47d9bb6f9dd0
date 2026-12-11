@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>液流电池配流台 · Flow Distribution Console</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">⚡</div>
+      <div>
+        <h1>液流电池削峰配流台</h1>
+        <p>毡层 [0,1]² 有限体积仿真 · 32/64 阶对照 · q∈[0,4] 全程 c≥m 最大正 ΔE</p>
+      </div>
+    </div>
+    <div class="state-strip" id="stateStrip">
+      <div><span>累计 E</span><strong id="stateE">—</strong></div>
+      <div><span>罐 s</span><strong id="stateS">—</strong></div>
+      <div><span>毡内最低 c</span><strong id="stateCMin">—</strong></div>
+      <div><span>细格</span><strong>64×64</strong></div>
+      <div class="state-actions">
+        <button class="btn secondary" id="refillBtn" type="button">补罐 s=1</button>
+        <button class="btn danger" id="resetBtn" type="button">复位</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel control-panel">
+      <h2>工况与寻优</h2>
+      <form id="solveForm">
+        <label class="field">
+          <div class="field-head"><span>最低浓度阈值 m</span><output id="mOut">0.16</output></div>
+          <input id="m" name="m" type="range" min="0.01" max="0.8" step="0.01" value="0.16" />
+          <input class="number" id="mNum" type="number" min="0.000001" max="0.8" step="0.01" value="0.16" required />
+          <small>域：(0, 0.8]；约束为全时空轨迹 c≥m。</small>
+        </label>
+
+        <label class="field">
+          <div class="field-head"><span>电压参数 U</span><output id="uOut">0.80</output></div>
+          <input id="U" name="U" type="range" min="0.5" max="1.4" step="0.01" value="0.8" />
+          <input class="number" id="UNum" type="number" min="0.5" max="1.4" step="0.01" value="0.8" required />
+          <small>域：[0.5, 1.4]；反应项 j=(1.4−U)kc。</small>
+        </label>
+
+        <label class="field">
+          <div class="field-head"><span>运行时长 τ</span><output id="tauOut">1.50</output></div>
+          <input id="tau" name="tau" type="range" min="0.05" max="2" step="0.05" value="1.5" />
+          <input class="number" id="tauNum" type="number" min="0.0001" max="2" step="0.05" value="1.5" required />
+          <small>域：(0, 2]；ΔE=∫(U∬j−0.04q²)dt。</small>
+        </label>
+
+        <div class="q-range-box">
+          <span>流量寻优区间</span><strong>q* ∈ [0, 4]</strong>
+          <small>下半区 y&lt;0.5：v=2q, k=1；余区 v=0, k=3。</small>
+        </div>
+
+        <button class="btn primary block" id="solveBtn" type="submit">求解细格最优 q*</button>
+        <button class="btn ghost block" id="sequenceBtn" type="button">播放题目验收序列</button>
+        <p class="hint" id="formHint">成功才提交细格 c、s 并累计 E；无解或越界将拒收并保留原态。</p>
+      </form>
+    </section>
+
+    <section class="panel result-panel">
+      <div class="result-head">
+        <div>
+          <h2>求解结果</h2>
+          <p id="resultMessage" class="muted">尚未求解。可使用默认 m=0.16、U=0.8、τ=1.5 复现 q*≈0.78、ΔE≈0.721、s≈0.822。</p>
+        </div>
+        <div id="badge" class="badge idle">待计算</div>
+      </div>
+
+      <div class="metric-grid">
+        <div class="metric primary-metric">
+          <span>最优配流 q*</span>
+          <strong id="qStar">—</strong>
+          <small id="qMeta">细格 64 阶</small>
+        </div>
+        <div class="metric">
+          <span>细格 ΔE</span>
+          <strong id="fineE">—</strong>
+          <small>本次增量</small>
+        </div>
+        <div class="metric">
+          <span>细格 s</span>
+          <strong id="fineS">—</strong>
+          <small>期末罐浓度</small>
+        </div>
+        <div class="metric">
+          <span>全程最低 c</span>
+          <strong id="fineCMin">—</strong>
+          <small id="fineCMinMeta">—</small>
+        </div>
+        <div class="metric">
+          <span>累计 E（已保存）</span>
+          <strong id="cumE">—</strong>
+          <small>重启/续算保留</small>
+        </div>
+        <div class="metric">
+          <span>求解耗时</span>
+          <strong id="elapsed">—</strong>
+          <small>后端优化</small>
+        </div>
+      </div>
+
+      <h3>32 / 64 阶对照</h3>
+      <div class="table-wrap">
+        <table id="gridTable">
+          <thead>
+            <tr><th>网格阶</th><th>q</th><th>ΔE</th><th>s</th><th>最低 c</th><th>守恒残差</th><th>时间步</th><th>仿真耗时</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>32</td><td id="g32q">—</td><td id="g32E">—</td><td id="g32s">—</td><td id="g32c">—</td><td id="g32err">—</td><td id="g32steps">—</td><td id="g32ms">—</td></tr>
+            <tr><td>64</td><td id="g64q">—</td><td id="g64E">—</td><td id="g64s">—</td><td id="g64c">—</td><td id="g64err">—</td><td id="g64steps">—</td><td id="g64ms">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="charts-grid">
+        <div class="chart-card">
+          <h3>收益与缺液约束扫描</h3>
+          <canvas id="scanChart" width="720" height="360" aria-label="q scan chart"></canvas>
+          <div class="legend">
+            <span><i class="line blue"></i>ΔE(q)</span>
+            <span><i class="line orange"></i>c_min(q)</span>
+            <span><i class="line red"></i>m</span>
+            <span><i class="marker green"></i>q*</span>
+          </div>
+        </div>
+        <div class="chart-card heat-card">
+          <h3>细格期末 c 场（64×64）</h3>
+          <canvas id="heatmap" width="64" height="64"></canvas>
+          <div class="heat-legend"><span>低 c</span><div id="heatBar"></div><span>高 c</span></div>
+          <p class="muted" id="heatMeta">求解成功后显示已提交状态。</p>
+        </div>
+      </div>
+
+      <details class="scan-details">
+        <summary>32 阶全局 q 扫描明细（41 点）</summary>
+        <div class="table-wrap">
+          <table id="scanTable">
+            <thead><tr><th>q</th><th>ΔE</th><th>s</th><th>c_min</th><th>c≥m</th><th>ΔE&gt;0</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+
+    <section class="panel history-panel">
+      <h2>状态与审计记录</h2>
+      <div id="historyList" class="history-list"><p class="muted">暂无操作。</p></div>
+      <h3>验收序列提示</h3>
+      <ol class="script-list">
+        <li>复位到 c=s=1、E=0。</li>
+        <li>m=0.16，(U,τ)=(0.8,1.5)：应得 q*≈0.78，ΔE≈0.721，s≈0.822。</li>
+        <li>保持 m=0.16，续算 (U,τ)=(0.6,1)：应无可行 q 并拒收，原态不变。</li>
+        <li>补罐 s=1（保留 c,E），再算 (0.8,1)：应得 q*≈1.05，ΔE≈0.296，s≈0.783。</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>Flow Distribution Console · 无外部前端依赖 · Docker Compose 启动</span>
+    <span id="serverTime"></span>
+  </footer>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>

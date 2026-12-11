@@ -1,0 +1,6 @@
+== Flow console prescribed sequence check ==
+STEP1 m=0.16 U=0.8 tau=1.5 accepted=true status=accepted q*=0.7797 N32 dE=0.720005 s=0.822379 cMin=0.180276 | N64 dE=0.720332 s=0.82188 cMin=0.180209 ms=843.4
+STEP2 continue U=0.6 tau=1 accepted=false status=no_feasible_q message=q∈[0,4] 内全程最低浓度仍低于 m；按规则拒收并保留原态。 ms=262
+REFILL s=1, retained E=0.720332 c64 min=0.180209
+STEP3 refill U=0.8 tau=1 accepted=true status=accepted q*=1.05 N32 dE=0.294736 s=0.783815 cMin=0.160521 | N64 dE=0.295221 s=0.783179 cMin=0.160205 ms=553.9
+ANCHOR_CHECK=PASS

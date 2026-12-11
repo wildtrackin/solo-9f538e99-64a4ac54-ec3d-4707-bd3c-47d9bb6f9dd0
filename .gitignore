@@ -1,0 +1,11 @@
+build/
+data/
+*.bin
+*.tmp
+*.o
+*.obj
+compile_commands.json
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc

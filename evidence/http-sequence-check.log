@@ -1,0 +1,28 @@
+CALL reset: HTTP 200, wall 0.8 ms
+CALL solve_0.16_0.8_1.5: HTTP 200, wall 868.9 ms
+CALL state_after_first: HTTP 200, wall 0.7 ms
+CALL continue_0.6_1_reject: HTTP 200, wall 269.7 ms
+CALL state_after_rejection: HTTP 200, wall 0.6 ms
+CALL refill_tank: HTTP 200, wall 0.9 ms
+CALL state_after_refill: HTTP 200, wall 0.7 ms
+CALL solve_refill_0.8_1: HTTP 200, wall 609.9 ms
+CALL state_after_final: HTTP 200, wall 0.6 ms
+[PASS] first accepted: status=accepted
+[PASS] first q*=0.78 ±0.02: qStar=0.779737
+[PASS] first fine ΔE=0.721 ±0.006: N64 deltaE=0.720332191; N32=0.720004528
+[PASS] first fine s=0.822 ±0.006: N64 s=0.821879615; N32=0.822379228
+[PASS] first 32/64 conservation <=1e-7: err32=2.660e-15, err64=2.220e-15
+[PASS] first backend elapsed <=1500 ms: elapsedMs=867.5
+[PASS] continuation rejected: accepted=False, status=no_feasible_q
+[PASS] rejection preserves c/s/E: before E=0.720332191193 s=0.821879615432 cMin=0.180209258144; after E=0.720332191193 s=0.821879615432 cMin=0.180209258144
+[PASS] refill sets s=1 and retains E/c: refill s=1, E=0.720332191193, cMin=0.180209258144
+[PASS] final accepted: status=accepted
+[PASS] refill q*=1.05 ±0.02: qStar=1.050000
+[PASS] refill ΔE=0.296 ±0.006: N64 deltaE=0.295220502; N32=0.294735995
+[PASS] refill s=0.783 ±0.006: N64 s=0.783179453; N32=0.783814531
+[PASS] final cMin >= m: N64 cMin=0.160204504
+[PASS] final conservation <=1e-7: err32=3.550e-15, err64=5.770e-15
+[PASS] final backend elapsed <=1500 ms: elapsedMs=608.5
+
+Wrote /tmp/solo-develop.E39hHbFx/output/verify-final4/http-sequence-summary.json
+HTTP_SEQUENCE_CHECK=PASS
